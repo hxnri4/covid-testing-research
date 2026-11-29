@@ -1,9 +1,9 @@
 # H2 antibody table (`H2_sero.csv`)
 
 **Source:** CDC Nationwide Commercial Laboratory Seroprevalence Survey (`Reproduce/sero.csv`), all-ages anti-N cumulative prevalence, statewide, rounds 1-30.
-**Script:** `h2_sero_prepare.py` (same cleaning rules as `h1_create_merge.py`, so the two tables match).
+**Script:** `h2_sero_prepa.py` (same cleaning rules as `h1_create_merge.py`, so the two tables match).
 
-Run: `python h2_sero_prepare.py Reproduce/sero.csv Results/H2_sero.csv`
+Run: `python h2_sero_prepa.py Reproduce/sero.csv Results/H2_sero.csv`
 
 ## What is in it
 - One row per state and round: 50 states × 30 rounds = 1,500 rows, from Jul 2020 to Feb 2022.
