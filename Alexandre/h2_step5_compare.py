@@ -9,8 +9,8 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 IN = ROOT / "Paul" / "H2_predictions_final.csv"
-OUT_RES = ROOT / "Results"; OUT_FIG = ROOT / "Figures"
-OUT_RES.mkdir(exist_ok=True); OUT_FIG.mkdir(exist_ok=True)
+OUT_RES = ROOT / "Alexandre" / "Results"; OUT_FIG = ROOT / "Alexandre" / "Figures"
+OUT_RES.mkdir(parents=True, exist_ok=True); OUT_FIG.mkdir(parents=True, exist_ok=True)
 B = 2000                              # bootstrap replications
 rng = np.random.default_rng(2026)     # fixed seed for reproducibility
 
