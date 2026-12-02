@@ -1,0 +1,9 @@
+scheme,subset,n_rounds,DM_round_t,DM_round_p,rboot_lo,rboot_hi,rounds_changing_better
+temporal (primary),all,20,-1.0401,0.2983,-0.2555,0.0139,11
+"temporal, ridge",all,20,-0.9936,0.3204,-0.2016,0.0151,11
+state-grouped CV,all,29,1.9074,0.0565,0.0093,0.142,18
+10-fold CV,all,29,2.1628,0.0306,0.0133,0.1412,21
+"10-fold CV, state-fixed",all,29,1.43,0.1527,-0.014,0.2168,16
+temporal (primary),regular gap (<=30 days),19,-0.9301,0.3523,-0.0171,0.0175,10
+temporal (primary),pre-Omicron (rounds 10-27),18,-1.0782,0.2809,-0.2823,0.0127,10
+temporal (primary),excluding round 24 (summer pause),19,0.3078,0.7582,-0.017,0.0205,11
